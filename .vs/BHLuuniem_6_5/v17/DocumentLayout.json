@@ -1,0 +1,203 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\University\\CSharp\\BHLuuniem_6_5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4DDB8E2B-DA7A-4820-BE47-20A8960F773F}|BHLuuniem_6_5.csproj|d:\\university\\csharp\\bhluuniem_6_5\\hoadon\\frm_hdban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DDB8E2B-DA7A-4820-BE47-20A8960F773F}|BHLuuniem_6_5.csproj|solutionrelative:hoadon\\frm_hdban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DDB8E2B-DA7A-4820-BE47-20A8960F773F}|BHLuuniem_6_5.csproj|D:\\University\\CSharp\\BHLuuniem_6_5\\hoadon\\frm_hdban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4DDB8E2B-DA7A-4820-BE47-20A8960F773F}|BHLuuniem_6_5.csproj|solutionrelative:hoadon\\frm_hdban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DDB8E2B-DA7A-4820-BE47-20A8960F773F}|BHLuuniem_6_5.csproj|d:\\university\\csharp\\bhluuniem_6_5\\classes\\function.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DDB8E2B-DA7A-4820-BE47-20A8960F773F}|BHLuuniem_6_5.csproj|solutionrelative:classes\\function.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DDB8E2B-DA7A-4820-BE47-20A8960F773F}|BHLuuniem_6_5.csproj|d:\\university\\csharp\\bhluuniem_6_5\\danhmuc\\frm_sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DDB8E2B-DA7A-4820-BE47-20A8960F773F}|BHLuuniem_6_5.csproj|solutionrelative:danhmuc\\frm_sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DDB8E2B-DA7A-4820-BE47-20A8960F773F}|BHLuuniem_6_5.csproj|D:\\University\\CSharp\\BHLuuniem_6_5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DDB8E2B-DA7A-4820-BE47-20A8960F773F}|BHLuuniem_6_5.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DDB8E2B-DA7A-4820-BE47-20A8960F773F}|BHLuuniem_6_5.csproj|d:\\university\\csharp\\bhluuniem_6_5\\danhmuc\\frm_khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DDB8E2B-DA7A-4820-BE47-20A8960F773F}|BHLuuniem_6_5.csproj|solutionrelative:danhmuc\\frm_khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DDB8E2B-DA7A-4820-BE47-20A8960F773F}|BHLuuniem_6_5.csproj|d:\\university\\csharp\\bhluuniem_6_5\\classes\\dataprocesser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DDB8E2B-DA7A-4820-BE47-20A8960F773F}|BHLuuniem_6_5.csproj|solutionrelative:classes\\dataprocesser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DDB8E2B-DA7A-4820-BE47-20A8960F773F}|BHLuuniem_6_5.csproj|d:\\university\\csharp\\bhluuniem_6_5\\danhmuc\\frm_chatlieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DDB8E2B-DA7A-4820-BE47-20A8960F773F}|BHLuuniem_6_5.csproj|solutionrelative:danhmuc\\frm_chatlieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DDB8E2B-DA7A-4820-BE47-20A8960F773F}|BHLuuniem_6_5.csproj|d:\\university\\csharp\\bhluuniem_6_5\\danhmuc\\frm_sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4DDB8E2B-DA7A-4820-BE47-20A8960F773F}|BHLuuniem_6_5.csproj|solutionrelative:danhmuc\\frm_sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DDB8E2B-DA7A-4820-BE47-20A8960F773F}|BHLuuniem_6_5.csproj|D:\\University\\CSharp\\BHLuuniem_6_5\\frm_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4DDB8E2B-DA7A-4820-BE47-20A8960F773F}|BHLuuniem_6_5.csproj|solutionrelative:frm_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 266,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Function.cs",
+              "DocumentMoniker": "D:\\University\\CSharp\\BHLuuniem_6_5\\Classes\\Function.cs",
+              "RelativeDocumentMoniker": "Classes\\Function.cs",
+              "ToolTip": "D:\\University\\CSharp\\BHLuuniem_6_5\\Classes\\Function.cs",
+              "RelativeToolTip": "Classes\\Function.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T08:08:39.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frm_KhachHang.cs",
+              "DocumentMoniker": "D:\\University\\CSharp\\BHLuuniem_6_5\\DanhMuc\\frm_KhachHang.cs",
+              "RelativeDocumentMoniker": "DanhMuc\\frm_KhachHang.cs",
+              "ToolTip": "D:\\University\\CSharp\\BHLuuniem_6_5\\DanhMuc\\frm_KhachHang.cs",
+              "RelativeToolTip": "DanhMuc\\frm_KhachHang.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAwwKoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T04:22:40.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\University\\CSharp\\BHLuuniem_6_5\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\University\\CSharp\\BHLuuniem_6_5\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwBIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T07:13:29.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frm_HDBan.cs [Design]",
+              "DocumentMoniker": "D:\\University\\CSharp\\BHLuuniem_6_5\\HoaDon\\frm_HDBan.cs",
+              "RelativeDocumentMoniker": "HoaDon\\frm_HDBan.cs",
+              "ToolTip": "D:\\University\\CSharp\\BHLuuniem_6_5\\HoaDon\\frm_HDBan.cs [Design]",
+              "RelativeToolTip": "HoaDon\\frm_HDBan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T05:50:17.95Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DataProcesser.cs",
+              "DocumentMoniker": "D:\\University\\CSharp\\BHLuuniem_6_5\\Classes\\DataProcesser.cs",
+              "RelativeDocumentMoniker": "Classes\\DataProcesser.cs",
+              "ToolTip": "D:\\University\\CSharp\\BHLuuniem_6_5\\Classes\\DataProcesser.cs",
+              "RelativeToolTip": "Classes\\DataProcesser.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCIAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T04:33:52.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frm_SanPham.cs",
+              "DocumentMoniker": "D:\\University\\CSharp\\BHLuuniem_6_5\\DanhMuc\\frm_SanPham.cs",
+              "RelativeDocumentMoniker": "DanhMuc\\frm_SanPham.cs",
+              "ToolTip": "D:\\University\\CSharp\\BHLuuniem_6_5\\DanhMuc\\frm_SanPham.cs",
+              "RelativeToolTip": "DanhMuc\\frm_SanPham.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAUwEUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T07:19:50.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frm_ChatLieu.cs",
+              "DocumentMoniker": "D:\\University\\CSharp\\BHLuuniem_6_5\\DanhMuc\\frm_ChatLieu.cs",
+              "RelativeDocumentMoniker": "DanhMuc\\frm_ChatLieu.cs",
+              "ToolTip": "D:\\University\\CSharp\\BHLuuniem_6_5\\DanhMuc\\frm_ChatLieu.cs",
+              "RelativeToolTip": "DanhMuc\\frm_ChatLieu.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwBcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T04:50:16.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frm_SanPham.cs [Design]",
+              "DocumentMoniker": "D:\\University\\CSharp\\BHLuuniem_6_5\\DanhMuc\\frm_SanPham.cs",
+              "RelativeDocumentMoniker": "DanhMuc\\frm_SanPham.cs",
+              "ToolTip": "D:\\University\\CSharp\\BHLuuniem_6_5\\DanhMuc\\frm_SanPham.cs [Design]",
+              "RelativeToolTip": "DanhMuc\\frm_SanPham.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T04:24:13.738Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frm_Main.cs [Design]",
+              "DocumentMoniker": "D:\\University\\CSharp\\BHLuuniem_6_5\\frm_Main.cs",
+              "RelativeDocumentMoniker": "frm_Main.cs",
+              "ToolTip": "D:\\University\\CSharp\\BHLuuniem_6_5\\frm_Main.cs [Design]",
+              "RelativeToolTip": "frm_Main.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T02:49:01.11Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 193,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frm_HDBan.cs",
+              "DocumentMoniker": "D:\\University\\CSharp\\BHLuuniem_6_5\\HoaDon\\frm_HDBan.cs",
+              "RelativeDocumentMoniker": "HoaDon\\frm_HDBan.cs",
+              "ToolTip": "D:\\University\\CSharp\\BHLuuniem_6_5\\HoaDon\\frm_HDBan.cs",
+              "RelativeToolTip": "HoaDon\\frm_HDBan.cs",
+              "ViewState": "AgIAACIBAAAAAAAAAAAkwCwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T06:48:17.99Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 187,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

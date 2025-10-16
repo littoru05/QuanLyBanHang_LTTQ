@@ -1,0 +1,34 @@
+D:\University\Lập trình web\BHLuuniem_6_5\bin\Debug\BHLuuniem_6_5.exe.config
+D:\University\Lập trình web\BHLuuniem_6_5\bin\Debug\BHLuuniem_6_5.exe
+D:\University\Lập trình web\BHLuuniem_6_5\bin\Debug\BHLuuniem_6_5.pdb
+D:\University\Lập trình web\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.csproj.AssemblyReference.cache
+D:\University\Lập trình web\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.frm_Main.resources
+D:\University\Lập trình web\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.frm_SanPham.resources
+D:\University\Lập trình web\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.Properties.Resources.resources
+D:\University\Lập trình web\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.csproj.GenerateResource.cache
+D:\University\Lập trình web\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.csproj.CoreCompileInputs.cache
+D:\University\Lập trình web\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.exe
+D:\University\Lập trình web\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.pdb
+D:\University\Lập trình web\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.exe.config
+D:\University\Lập trình web\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.frm_ChatLieu.resources
+D:\University\Lập trình web\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.frm_KhachHang.resources
+D:\University\Lập trình web\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.frm_NhanVien.resources
+D:\University\Lập trình web\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.frm_HDBan.resources
+D:\University\Lập trình web\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.frm_DoanhThu.resources
+D:\University\CSharp\BHLuuniem_6_5\bin\Debug\BHLuuniem_6_5.exe.config
+D:\University\CSharp\BHLuuniem_6_5\bin\Debug\BHLuuniem_6_5.exe
+D:\University\CSharp\BHLuuniem_6_5\bin\Debug\BHLuuniem_6_5.pdb
+D:\University\CSharp\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.csproj.AssemblyReference.cache
+D:\University\CSharp\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.frm_ChatLieu.resources
+D:\University\CSharp\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.frm_KhachHang.resources
+D:\University\CSharp\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.frm_NhanVien.resources
+D:\University\CSharp\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.frm_Main.resources
+D:\University\CSharp\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.frm_SanPham.resources
+D:\University\CSharp\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.frm_HDBan.resources
+D:\University\CSharp\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.Properties.Resources.resources
+D:\University\CSharp\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.frm_DoanhThu.resources
+D:\University\CSharp\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.csproj.GenerateResource.cache
+D:\University\CSharp\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.csproj.CoreCompileInputs.cache
+D:\University\CSharp\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.exe
+D:\University\CSharp\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.pdb
+D:\University\CSharp\BHLuuniem_6_5\obj\Debug\BHLuuniem_6_5.exe.config
